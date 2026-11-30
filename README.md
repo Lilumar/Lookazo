@@ -1,3 +1,5 @@
-# Lookazo (versión de prueba)
+# Lookazo: prototipo de diseño (versión de prueba)
 
-Abre index.html. HTML, CSS y fuentes locales, sin dependencias ni compilación; sirve en GitHub Pages. Imágenes de portada generadas con IA (inspiración); Mujer > Deportivo usa fotos de Pexels (ver creditos.html y CREDITOS.md). Los enlaces a Zara y El Corte Inglés abren búsquedas, no productos exactos. Precios, tallas y existencias no están verificados.
+Abre index.html. No necesita servidor, dependencias ni compilación. Cada página es un archivo HTML. Autoría en la cabecera: María Cabanillas.
+
+Contenido: 3 públicos x 4 estilos, 9 ideas por estilo, con fotos de Pexels (ver CREDITOS.md) y enlaces de búsqueda a Zara y El Corte Inglés. NO son productos exactos de las tiendas y no hay precios, ofertas ni existencias verificados. Las imágenes de portada son ilustraciones generadas con IA. No se ha subido a GitHub.
