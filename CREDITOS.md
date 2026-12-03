@@ -15,7 +15,7 @@ Fotos de looks: Pexels (https://www.pexels.com/license/). Las tres imágenes de 
 - 08. Lucas Brown: https://www.pexels.com/photo/curly-haired-woman-in-white-sneakers-16135845/
 - 09. Mert Coşkun: https://www.pexels.com/photo/young-woman-in-stylish-streetwear-by-urban-doorway-31063929/
 
-## Mujer · clasico
+## Mujer · clásico
 
 - 01. PNW Production: https://www.pexels.com/photo/woman-in-brown-blazer-and-trousers-standing-on-brown-grass-field-7576752/
 - 02. Leeloo The First: https://www.pexels.com/photo/a-beautiful-woman-in-black-blazer-and-pants-standing-on-the-street-5900416/
@@ -27,7 +27,27 @@ Fotos de looks: Pexels (https://www.pexels.com/license/). Las tres imágenes de 
 - 08. Amir Esrafili: https://www.pexels.com/photo/woman-in-blazer-and-pants-standing-near-a-metal-gate-12894631/
 - 09. Daniel Ursache: https://www.pexels.com/photo/woman-in-beige-coat-and-trousers-standing-beside-wall-9823810/
 
-## Mujer · fiesta
+## Mujer · oficina
+
+- 01. Eko Agalarov: https://www.pexels.com/photo/confident-woman-in-stylish-pinstripe-suit-on-city-street-29946828/
+- 02. Mikhail Nilov: https://www.pexels.com/photo/a-businesswoman-walking-near-the-building-7682116/
+- 03. Juliana Pires: https://www.pexels.com/photo/woman-in-white-one-piece-suit-and-blue-blazer-walking-out-of-building-16861207/
+- 04. Shazard R.: https://www.pexels.com/photo/woman-in-olive-green-blazer-and-pants-standing-on-sidewalk-14156589/
+- 05. Zulfugar Karimov: https://www.pexels.com/photo/confident-woman-in-stylish-business-attire-outdoors-34883600/
+- 06. RDNE Stock project: https://www.pexels.com/photo/professional-woman-in-gray-blazer-top-and-black-pants-5778705/
+- 07. bawasa photography: https://www.pexels.com/photo/confident-businesswoman-in-a-suit-walking-outdoors-33713363/
+
+## Mujer · confort
+
+- 01. KATRIN BOLOVTSOVA: https://www.pexels.com/photo/a-woman-in-beige-shirt-and-pants-standing-beside-amber-jar-6976822/
+- 02. Taiye Salawu: https://www.pexels.com/photo/comfortable-loungewear-fashion-shoot-in-nigeria-37220886/
+- 03. Khalifa Yahaya: https://www.pexels.com/photo/stylish-woman-in-purple-tracksuit-outdoors-36415148/
+- 04. Karina Rymarchuk: https://www.pexels.com/photo/a-woman-in-pink-tracksuit-and-sneakers-posing-for-the-camera-19279869/
+- 05. Khalifa Yahaya: https://www.pexels.com/photo/casual-streetwear-fashion-outdoor-photoshoot-36415152/
+- 06. Amr Osman: https://www.pexels.com/photo/woman-in-gray-sweater-posing-6430130/
+- 07. Adhen Wijaya Kusuma: https://www.pexels.com/photo/a-woman-in-knitted-sweater-standing-on-the-street-12748953/
+
+## Fotos retiradas de la web · fiesta
 
 - 01. Criativa Pix Fotografia: https://www.pexels.com/photo/woman-wearing-party-dress-13330459/
 - 02. Luis Erives: https://www.pexels.com/photo/woman-in-a-dress-and-heels-posing-at-her-birthday-party-17046437/
@@ -38,6 +58,26 @@ Fotos de looks: Pexels (https://www.pexels.com/license/). Las tres imágenes de 
 - 07. Vika Glitter: https://www.pexels.com/photo/a-woman-in-a-colorful-dress-posing-for-a-photo-27677904/
 - 08. Evoking Ephemerality: https://www.pexels.com/photo/model-in-a-pink-cocktail-dress-in-the-park-20109299/
 - 09. Built By King: https://www.pexels.com/photo/curly-haired-woman-wearing-gray-dress-on-white-background-6825906/
+
+## Fotos retiradas de la web · invitada
+
+- 01. Yordy Bozada Cox: https://www.pexels.com/photo/beautiful-woman-wearing-summer-dress-12002418/
+- 02. rehman yousaf: https://www.pexels.com/photo/a-woman-in-satin-long-sleeves-dress-standing-near-white-background-while-posing-at-the-camera-13776727/
+- 03. Lucas Andrade: https://www.pexels.com/photo/back-of-a-long-haired-brunette-wearing-a-white-dress-15922094/
+- 04. Felix Young: https://www.pexels.com/photo/brunette-woman-posing-in-red-velvet-midi-dress-18335728/
+- 05. Felix Young: https://www.pexels.com/photo/elegant-woman-in-black-dress-at-indoor-event-34717964/
+- 06. _ofarias g: https://www.pexels.com/photo/elegant-woman-in-satin-evening-dress-indoors-37728714/
+- 07. Rob Ruth: https://www.pexels.com/photo/elegant-woman-in-evening-gown-at-luxurious-venue-38388451/
+
+## Mujer · fin de semana
+
+- 01. Harun: https://www.pexels.com/photo/model-in-trench-coat-walking-on-street-18904215/
+- 02. Михаил Крамор: https://www.pexels.com/photo/a-woman-in-tan-pants-and-white-top-walking-down-a-sidewalk-27505597/
+- 03. Gaurav Ranjitkar: https://www.pexels.com/photo/stylish-asian-woman-in-modern-outfit-walking-on-pavement-4434387/
+- 04. Nataliya Vaitkevich: https://www.pexels.com/photo/a-woman-in-a-knitted-sweater-and-jeans-at-a-sidewalk-5352632/
+- 05. Harry Cooke: https://www.pexels.com/photo/trendy-female-standing-near-wall-on-street-in-daylight-6533838/
+- 06. Néo Rioux: https://www.pexels.com/photo/a-woman-wearing-a-white-long-sleeved-shirt-and-wide-leg-pants-9489467/
+- 07. Connor Scott McManus: https://www.pexels.com/photo/woman-in-a-trench-coat-standing-outside-18400974/
 
 ## Hombre · casual
 
