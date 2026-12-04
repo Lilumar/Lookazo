@@ -1072,3 +1072,10 @@ button.file-compare-head { cursor: pointer; }
 #lz-cb label{display:block;margin:4px 0}
 
 .lz-titular{font-size:11px;line-height:1.5;margin:0 0 10px;opacity:.85}.lz-titular a{color:inherit}
+
+/* movil: opciones en fila horizontal con deslizamiento */
+@media(max-width:649px){
+.lz-home,.lz-styles,.lz-sport-grid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:6px}
+.lz-home::-webkit-scrollbar,.lz-styles::-webkit-scrollbar,.lz-sport-grid::-webkit-scrollbar{display:none}
+.lz-home>*,.lz-styles>*,.lz-sport-grid>*{flex:0 0 80%!important;min-width:0;scroll-snap-align:start}
+}
