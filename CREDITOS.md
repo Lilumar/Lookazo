@@ -163,17 +163,15 @@ Fotos de looks: Pexels (https://www.pexels.com/license/). Las tres imágenes de 
 - 08. finix photographer: https://www.pexels.com/photo/smiling-child-in-blue-basketball-uniform-35685638/
 - 09. Hakim LEVEL: https://www.pexels.com/photo/young-woman-in-casual-sportswear-outdoors-36572136/
 
-## Niños · fiesta
+## Niños · colegio
 
-- 01. Edit: https://www.pexels.com/photo/girl-in-purple-dress-standing-9385051/
-- 02. Edit: https://www.pexels.com/photo/girl-wearing-white-dress-holding-balloons-9627806/
-- 03. Eduardo Barrientos: https://www.pexels.com/photo/a-girl-in-a-purple-dress-and-a-tiara-holding-flowers-and-standing-in-front-of-a-building-15768559/
-- 04. Matheus Bertelli: https://www.pexels.com/photo/a-little-girl-in-a-princess-dress-standing-outside-19230210/
-- 05. RDNE Stock project: https://www.pexels.com/photo/a-girl-in-a-dress-jumping-8384330/
-- 06. Javier Captures The World: https://www.pexels.com/photo/a-smiling-girl-spinning-in-a-tulle-dress-17722718/
-- 07. Sóc Năng Động: https://www.pexels.com/photo/young-boy-in-a-formal-suit-and-bow-tie-36909815/
-- 08. Ismael Abdal Naby studio: https://www.pexels.com/photo/a-young-boy-in-a-red-suit-standing-next-to-a-tree-20159325/
-- 09. Jhon Macias: https://www.pexels.com/photo/quinceanera-celebration-in-lush-ecuadorian-garden-33057720/
+- 01. Ananya Mandial: https://www.pexels.com/photo/32541339/
+- 02. 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳: https://www.pexels.com/photo/32377096/
+- 03. Quí Trần: https://www.pexels.com/photo/33168452/
+- 04. cottonbro studio: https://www.pexels.com/photo/7207127/
+- 05. Soubhagya Maharana: https://www.pexels.com/photo/18275929/
+- 06. Lucero Estrella: https://www.pexels.com/photo/37647576/
+- 07. Andy Coffie: https://www.pexels.com/photo/14164902/
 
 ## Mujer · deportivo
 
