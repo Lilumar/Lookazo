@@ -15,6 +15,6 @@ Vista previa al compartir el enlace: las metaetiquetas Open Graph/Twitter están
 
 ## Preparación para Awin
 - Sin banner de prueba. Aviso legal, privacidad y cookies (aviso-legal.html, privacidad.html, cookies.html), banner de cookies (assets/cookies.js) y pie con enlaces en todas las páginas. No hay noindex ni robots.txt.
-- Datos del titular, NIF y domicilio: están como marcas amarillas [ENTRE CORCHETES] en aviso-legal.html y privacidad.html. Hay que sustituirlos.
+- Datos personales del titular: retirados de la web hasta que haya aprobación de afiliado.
 - check-publicar.py: lista lo que falta antes de publicar (marcas pendientes, noindex, banner, enlaces rotos).
 - creditos.html se genera con las 98 fotos que se muestran.
