@@ -116,6 +116,8 @@ Fotos de looks: Pexels (https://www.pexels.com/license/). Las tres imágenes de 
 - 07. Владимир Высоцкий: https://www.pexels.com/photo/man-in-tracksuit-sitting-on-bench-18078163/
 - 08. George Shervashidze: https://www.pexels.com/photo/stylish-black-man-in-sports-outfit-2776395/
 - 09. INFECTED Market: https://www.pexels.com/photo/athletic-man-in-sportwear-on-white-background-28758300/
+- Detalle de jogger antracita (lunes de Deportivo). Sneep Crew: https://www.pexels.com/photo/a-person-wearing-back-jogger-and-white-sneaker-shoes-12739985/
+- Gorra deportiva negra (martes de Deportivo). Marcus Murphy: https://www.pexels.com/photo/black-and-white-cap-1878821/
 
 ## Hombre · fiesta
 
