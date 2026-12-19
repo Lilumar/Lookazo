@@ -78,6 +78,8 @@ Fotos de looks: Pexels (https://www.pexels.com/license/). Las tres imágenes de 
 - 05. Harry Cooke: https://www.pexels.com/photo/trendy-female-standing-near-wall-on-street-in-daylight-6533838/
 - 06. Néo Rioux: https://www.pexels.com/photo/a-woman-wearing-a-white-long-sleeved-shirt-and-wide-leg-pants-9489467/
 - 07. Connor Scott McManus: https://www.pexels.com/photo/woman-in-a-trench-coat-standing-outside-18400974/
+- Gafas de sol negras (jueves de Afterwork). Laura Chouette: https://www.pexels.com/photo/stylish-black-sunglasses-on-soft-white-fabric-28843756/
+- Detalle de vaqueros índigo (jueves de Afterwork). 丹 师: https://www.pexels.com/photo/stylish-tan-boots-on-dark-denim-jeans-30156822/
 
 ## Hombre · casual
 
